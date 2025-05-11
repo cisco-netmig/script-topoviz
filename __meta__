@@ -1,0 +1,10 @@
+{
+    "name": "Topoviz",
+    "version": "1.0.0",
+    "author": "Sanjeev Krishna",
+    "uuid": "8fe590d3-0368-41f4-9ad9-de41ff31c33f",
+    "tags": [
+        "Pre-Migration",
+        "NetworkVisualizer"
+    ]
+}
